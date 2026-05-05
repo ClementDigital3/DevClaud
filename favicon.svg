@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" fill="#05050a" rx="4"/>
+  <rect x="1" y="1" width="98" height="98" fill="none" stroke="#b8ff4f" stroke-width="2" rx="3"/>
+  <line x1="1" y1="18" x2="1" y2="1" stroke="#b8ff4f" stroke-width="2.5" stroke-linecap="square"/>
+  <line x1="1" y1="1" x2="18" y2="1" stroke="#b8ff4f" stroke-width="2.5" stroke-linecap="square"/>
+  <line x1="82" y1="1" x2="99" y2="1" stroke="#b8ff4f" stroke-width="2.5" stroke-linecap="square"/>
+  <line x1="99" y1="1" x2="99" y2="18" stroke="#b8ff4f" stroke-width="2.5" stroke-linecap="square"/>
+  <line x1="1" y1="82" x2="1" y2="99" stroke="#b8ff4f" stroke-width="2.5" stroke-linecap="square"/>
+  <line x1="1" y1="99" x2="18" y2="99" stroke="#b8ff4f" stroke-width="2.5" stroke-linecap="square"/>
+  <line x1="82" y1="99" x2="99" y2="99" stroke="#b8ff4f" stroke-width="2.5" stroke-linecap="square"/>
+  <line x1="99" y1="82" x2="99" y2="99" stroke="#b8ff4f" stroke-width="2.5" stroke-linecap="square"/>
+  <text x="50" y="64" text-anchor="middle" fill="#b8ff4f" font-family="monospace" font-weight="700" font-size="40" letter-spacing="-2">CK</text>
+  <rect x="18" y="68" width="64" height="1.5" fill="#b8ff4f"/>
+</svg>
